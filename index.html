@@ -1,0 +1,132 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex">
+<title>Happy Birthday, Aniya</title><link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html,body{margin:0;min-height:100%}
+body{font:500 16px Quicksand,sans-serif;color:#7a1745;text-align:center;overflow-x:hidden;background:radial-gradient(circle at 50% 15%,#ffe3ee,#ff9cc0)}
+h1,h2{font-family:'Dancing Script',cursive;margin:8px 0;color:#c2185b}h1{font-size:clamp(34px,9vw,60px)}h2{font-size:32px}
+section{display:none;min-height:100vh;padding:64px 14px 40px;position:relative}section.on{display:block}
+button{font:700 16px Quicksand,sans-serif;border:0;border-radius:30px;padding:11px 24px;background:#e91e63;color:#fff;cursor:pointer}
+#home{position:fixed;top:12px;left:12px;z-index:50;background:#fff;color:#c2185b}
+.cat{position:relative;display:inline-block;margin:10px}.cat img{width:105px;height:105px;object-fit:cover;border-radius:50%;border:4px solid #fff;box-shadow:0 4px 14px #c2185b55}
+.cat i{position:absolute;top:-18px;left:50%;transform:translateX(-50%);font-style:normal;font-size:34px}
+#heart{position:absolute;top:70px;left:50%;margin-left:-60px;width:120px;font-size:110px;line-height:120px;color:#e91e63;animation:beat 1.2s infinite}
+@keyframes beat{15%{transform:scale(1.15)}}
+.pop{animation:pop .5s forwards!important}@keyframes pop{to{transform:scale(3);opacity:0}}
+#play{position:fixed;inset:0;width:100%;height:100%;touch-action:none}#game{position:static}
+.balloon{position:fixed;bottom:-120px;width:62px;height:78px;border-radius:50%;animation:rise linear forwards;pointer-events:none}
+.balloon:after{content:'';position:absolute;top:78px;left:30px;width:1px;height:45px;background:#7a174577}
+@keyframes rise{to{transform:translateY(calc(-100vh - 220px))}}
+#wish{display:none;position:relative;z-index:5;background:#fff0f6ee;border-radius:24px;max-width:360px;margin:40px auto;padding:18px}
+.pad{display:grid;grid-template-columns:repeat(3,72px);gap:12px;justify-content:center;margin:14px}
+.pad button{height:66px;font-size:22px;background:#fff;color:#c2185b;border-radius:50% 50% 45% 45%;box-shadow:0 5px 0 #f48fb1}
+#dots{font-size:34px;letter-spacing:8px}.no{animation:shake .4s}@keyframes shake{25%{transform:translateX(-12px)}75%{transform:translateX(12px)}}
+#book{width:min(90vw,360px);height:500px;margin:10px auto;position:relative;perspective:1400px}
+.leaf{position:absolute;inset:0;background:#fffaf3;border:8px solid #f8bbd0;border-radius:6px 16px 16px 6px;padding:14px;transform-origin:left;transition:transform .9s,opacity .4s .5s;backface-visibility:hidden;cursor:pointer;box-shadow:0 10px 24px #7a174544}
+.leaf img{width:100%;height:345px;object-fit:contain}.leaf.turned{transform:rotateY(-160deg);opacity:0;pointer-events:none}
+.leaf p,.pola p{font-family:'Dancing Script',cursive;font-size:21px;margin:8px 0}
+.row{display:flex;flex-wrap:wrap;justify-content:center;gap:18px;margin:20px 0}
+.pola{width:min(42vw,220px);background:#fff;padding:9px 9px 4px;box-shadow:0 8px 20px #7a174555;transform:rotate(-4deg)}.pola:nth-child(even){transform:rotate(4deg)}.pola img{width:100%;aspect-ratio:3/4;object-fit:cover}
+#cake{width:220px;margin:60px auto 8px;cursor:pointer}.tier{margin:0 auto;height:52px;border-radius:14px 14px 4px 4px;background:linear-gradient(#fff 0 14px,#f06292 14px)}
+.candles{display:flex;justify-content:center;gap:18px}.candles b{width:8px;height:40px;background:#90caf9;position:relative}.candles b:after{content:'';position:absolute;top:-19px;left:-3px;width:14px;height:19px;border-radius:50% 50% 45% 45%;background:#ffb300;box-shadow:0 0 14px #ffd54f;animation:beat .5s infinite}.out b:after{display:none}
+.gift{font-size:76px;background:none;padding:8px;animation:beat 1.6s infinite}
+#cupid{position:fixed;font-size:70px;top:20%;left:-90px;z-index:8;transition:left .9s,top .9s;pointer-events:none}
+#scroll{max-width:420px;margin:10px auto;background:#fdf0d5;border-top:14px solid #b98b4e;border-bottom:14px solid #b98b4e;border-radius:12px;overflow:hidden;max-height:0;opacity:0;transition:max-height 2s,opacity .6s;line-height:1.7}
+#scroll.open{max-height:900px;opacity:1}#scroll div{padding:18px 22px}#scroll img{width:150px;border-radius:12px}
+#tape{position:fixed;top:8px;right:8px;z-index:50;width:150px;padding:7px;border-radius:12px;background:linear-gradient(#5b2a45,#2e1223);color:#fff;box-shadow:0 5px 14px #0006;border:2px solid #f8bbd0}
+#tape .win{display:flex;justify-content:space-between;background:#ffe3ee;border-radius:20px;padding:3px 14px}
+#tape .reel{width:24px;height:24px;border-radius:50%;border:5px dashed #2e1223}#tape.play .reel{animation:spin 2s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+#tape small{display:block;font-size:11px;margin-top:4px}
+.fx{position:fixed;z-index:40;pointer-events:none;animation:fly 1.4s ease-out forwards}@keyframes fly{to{transform:translate(var(--x),var(--y)) rotate(360deg);opacity:0}}
+.float{position:fixed;bottom:-30px;color:#fff9;z-index:0;pointer-events:none;animation:up 9s linear forwards}@keyframes up{to{transform:translateY(-110vh) rotate(40deg)}}
+section.on{animation:in .7s}@keyframes in{from{opacity:0;transform:scale(.9)}}
+.leaf.cover{background:linear-gradient(135deg,#8e1a4d,#c2185b);border-color:#e8c468;color:#ffe9b0;display:flex;flex-direction:column;justify-content:center;align-items:center}.cover h2{color:#ffe9b0;font-size:44px}.cover span{font-size:80px}
+/* moonlit rose theme */
+body{color:#f6e3c5;background:radial-gradient(circle at 50% 10%,#6a1f45,#2a0c2e 55%,#12061c) fixed}
+h1,h2{color:#f3cd7a;text-shadow:0 0 18px #f3b96a66}
+button{background:linear-gradient(#a3163c,#70102d);border:1px solid #f3cd7a;color:#ffe9bd}
+#home,.pad button{background:#2a0f2b;color:#f3cd7a;box-shadow:0 4px 0 #8a6a2a}
+#heart{color:#d81b45;filter:drop-shadow(0 0 22px #ff4d6d)}#play path{filter:drop-shadow(0 0 3px #f3cd7a)}.float{color:#c9284fbb}
+#scroll{color:#4a1f2a;border:0;overflow:visible;background:none;max-height:none;opacity:1;transition:none;display:none}
+#scroll.open{display:block}.rod{height:22px;border-radius:12px;background:linear-gradient(#e6bd74,#7a5426);box-shadow:0 4px 10px #0008;margin:0 -10px}
+#scroll .paper{padding:0;background:#f8e8c4;overflow:hidden;display:grid;grid-template-rows:0fr;transition:grid-template-rows 3s ease}#scroll.unrolled .paper{grid-template-rows:1fr}.paper>div{min-height:0;overflow:hidden}.paper h2{color:#8e1a3a;text-shadow:none}
+.title{font-size:clamp(38px,11vw,64px);line-height:1.2;overflow-wrap:anywhere}
+.grow{opacity:0;transform-box:fill-box;transform-origin:center;animation:grow .8s forwards}@keyframes grow{from{opacity:0;transform:scale(0)}to{opacity:1;transform:scale(1)}}
+.corner{text-align:left;margin:0 0 0 4px;font-size:30px}
+.tier,.candles{opacity:0;animation:drop .8s cubic-bezier(.3,1.6,.6,1) forwards}@keyframes drop{from{opacity:0;transform:translateY(-200px)}to{opacity:1;transform:none}}
+.tier{height:58px;background:linear-gradient(#fff3dc 0 14px,#8e1a3a 14px);border-bottom:5px solid #f3cd7a}
+.pola,.leaf:not(.cover){color:#7a1f35}.float{z-index:-1}
+svg.art{width:min(80vw,300px);height:auto}
+</style></head><body>
+<button id="home">🏠 Home</button>
+<button id="tape" aria-label="Play or pause the birthday song"><div class="win"><div class="reel"></div><div class="reel"></div></div><small>▶ Play our song</small></button>
+<section id="game" class="on">
+ <div id="heart">♥</div>
+ <svg id="play"></svg>
+ <div id="hint" style="position:fixed;left:14px;bottom:10px;font-weight:700">Drag the arrow and shoot 🏹</div>
+ <div class="cat" style="position:fixed;right:6px;bottom:6px"><i>🎀</i><img src="images/cat.png" alt="Cat"></div>
+ </section>
+<section id="lock"><div class="cat"><i>👑</i><img src="images/cat.png" alt="Royal cat"></div><h2>Only my love may enter</h2><div id="dots">♡♡♡♡</div><div class="pad"></div><p id="say">The royal cat is guarding the door.</p></section>
+<section id="hello"><h1 class="title">Happy Birthday Aniyaaaaaaaa</h1><svg class="art" id="bouquet" viewBox="0 0 300 340" role="img" aria-label="Rose bouquet"></svg><br><div class="cat"><i>🌹</i><img src="images/cat.png" alt="Cat with roses"></div><br><button data-go="party">Next</button></section>
+<section id="album"><h2>Our little album 🌹</h2><div id="book"></div><p>Tap a page to turn it</p><button id="back">Previous page</button> <button data-go="gifts">Open your gifts</button><br><div class="cat"><i>🌷</i><img src="images/cat.png" alt="Cat with a flower"></div></section>
+<section id="party"><h2 class="corner">Obviously Cake first</h2><div id="cake"><div class="candles" style="animation-delay:2.4s"><b></b><b></b><b></b><b></b></div><div class="tier" style="width:110px;animation-delay:1.7s"></div><div class="tier" style="width:165px;animation-delay:1s"></div><div class="tier" style="width:220px;animation-delay:.3s"></div></div><h1>Happy birthday Aniya</h1><p id="blow">Tap the cake to blow out the candles</p><div class="row" id="polas"></div><div class="cat"><i>🧁</i><img src="images/cat.png" alt="Cat wanting cake"></div><br><button data-go="album">Open our album</button></section>
+<section id="gifts"><h2>Pick a gift 🎁</h2><div class="row" id="boxes"><button class="gift">🎁</button><button class="gift">💝</button><button class="gift">🎁</button></div>
+ <div id="scroll"><div class="rod"></div><div class="paper"><div><div style="padding:18px"><img src="images/13957.jpg" alt="Aniya smiling"><h2>My dearest Aniya,</h2><p>Happy birthday. You make ordinary days feel like something worth remembering. I love your smile, your silly faces and the way you make any place feel like home.</p><p>I wish you a year full of good health, loud laughter, big dreams coming true and endless coffee dates. Whatever this year brings, I want to be beside you for it.</p><p>Forever yours,<br>Abhay ❤</p></div></div></div><div class="rod"></div></div>
+ <button id="last" data-go="end" style="display:none">One last thing</button><br>
+ <div class="cat"><i>💌</i><img src="images/cat.png" alt="Cat with a letter"></div></section>
+<section id="end"><h1 class="title">Happy birthday Aniya!</h1><svg class="art" viewBox="0 0 300 320" role="img" aria-label="Teddy bear sitting and holding flowers">
+<g fill="#b97a48"><circle cx="90" cy="55" r="32"/><circle cx="210" cy="55" r="32"/><ellipse cx="150" cy="215" rx="85" ry="80"/><circle cx="150" cy="105" r="72"/><ellipse cx="72" cy="278" rx="50" ry="32"/><ellipse cx="228" cy="278" rx="50" ry="32"/></g>
+<g fill="#eac39a"><circle cx="90" cy="55" r="16"/><circle cx="210" cy="55" r="16"/><ellipse cx="150" cy="132" rx="36" ry="28"/><circle cx="62" cy="280" r="18"/><circle cx="238" cy="280" r="18"/></g>
+<g fill="#2b140c"><circle cx="123" cy="95" r="8"/><circle cx="177" cy="95" r="8"/><ellipse cx="150" cy="120" rx="13" ry="9"/></g><path d="M134 140q16 14 32 0" stroke="#2b140c" stroke-width="4" fill="none"/>
+<path d="M150 265L105 185h90z" fill="#f8e8c4"/><g font-size="44" text-anchor="middle"><text x="115" y="196">🌹</text><text x="185" y="196">🌹</text><text x="150" y="182">🌹</text><text x="150" y="215">🌷</text></g>
+<g fill="#b97a48"><ellipse cx="102" cy="222" rx="42" ry="22" transform="rotate(25 102 222)"/><ellipse cx="198" cy="222" rx="42" ry="22" transform="rotate(-25 198 222)"/></g></svg><br><div class="cat"><i>💞</i><img src="images/cat.png" alt="Happy cat"></div></section>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+function go(id){$$('section').forEach(s=>s.classList.toggle('on',s.id==id));scrollTo(0,0)}
+$$('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));
+$('#home').onclick=()=>{$('#heart').classList.remove('pop');svg.style.display=$('#hint').style.display=$('#heart').style.display='';shot=false;pull=0;code='';$('#dots').textContent='♡♡♡♡';go('game');aim()};
+// page 1: bow and arrow
+const svg=$('#play');let drag=null,pull=0,shot=false,A,H;
+function draw(d,fly=0){const x=A.x+Math.cos(A.a)*(fly-d),y=A.y+Math.sin(A.a)*(fly-d);
+ svg.innerHTML=`<g transform="translate(${A.x} ${A.y}) rotate(${A.a*180/Math.PI})" fill="none"><path d="M0-70Q55 0 0 70" stroke="#8d4b2f" stroke-width="9" stroke-linecap="round"/><path d="M0-70L${shot?0:-d} 0L0 70" stroke="#7a1745" stroke-width="2"/></g><g transform="translate(${x} ${y}) rotate(${A.a*180/Math.PI})"><path d="M0 0H85" stroke="#7a1745" stroke-width="5"/><path d="M82-11L108 0L82 11Z" fill="#e91e63"/><path d="M0 0l-14-12h18l14 12-14 12h-18z" fill="#fff"/></g>`}
+function aim(){const r=$('#heart').getBoundingClientRect();H={x:r.left+60,y:r.top+60};const x=85,y=innerHeight-150;A={x,y,a:Math.atan2(H.y-y,H.x-x)};if(!shot&&r.width)draw(0)}
+addEventListener('resize',aim);aim();
+svg.onpointerdown=e=>{if(shot||Math.hypot(e.clientX-A.x,e.clientY-A.y)>130)return;drag={x:e.clientX,y:e.clientY};svg.setPointerCapture(e.pointerId)};
+svg.onpointermove=e=>{if(!drag)return;pull=Math.max(0,Math.min(70,(drag.x-e.clientX)*Math.cos(A.a)+(drag.y-e.clientY)*Math.sin(A.a)));draw(pull)};
+svg.onpointerup=()=>{if(!drag)return;drag=null;if(pull<25){draw(0);return}shot=true;const dist=Math.hypot(H.x-A.x,H.y-A.y)-95,t0=performance.now();
+ (function f(t){const k=Math.min(1,(t-t0)/450);draw(0,dist*k);if(k<1)requestAnimationFrame(f);else{burst(H.x,H.y,40);party()}})(t0)};
+function party(){$('#heart').classList.add('pop');setTimeout(()=>go('lock'),900)}
+// lock
+let code='';[1,2,3,4,5,6,7,8,9,'⌫',0,'❤'].forEach(k=>{const b=document.createElement('button');b.textContent=k;$('.pad').append(b);b.onclick=()=>{
+ if(k=='⌫')code=code.slice(0,-1);else if(k!='❤'&&code.length<4)code+=k;
+ $('#dots').textContent='♥'.repeat(code.length)+'♡'.repeat(4-code.length);
+ if(code.length==4){if(code=='3121')setTimeout(()=>{go('hello');burst(innerWidth/2,200,40)},300);else{$('#say').textContent='The cat says no. Try again, love.';$('#lock').classList.add('no');setTimeout(()=>{$('#lock').classList.remove('no');code='';$('#dots').textContent='♡♡♡♡'},600)}}}});
+// album and polaroids: edit the captions here
+const album=[['13095','Where the story began. Happy birthday, little one.'],['11389','Two of the softest hearts in one picture.'],['18753','Pretty in pink, and you know it.'],['15460','Even half asleep, you are my favourite view.']];
+const polas=[['13217','That smile gets me every time.'],['19198','One look and I forget my words.'],['11858','Infinite mirrors, and I would pick you in every one.'],['12380','My favourite face in the world.']];
+const leaves=[null,...album].map((p,i)=>{const d=document.createElement('div');d.className='leaf';d.style.zIndex=9-i;if(p){d.innerHTML=`<img src="images/${p[0]}.jpg" alt="Photo of Aniya"><p>${p[1]}</p><small>Page ${i} of 4</small>`}else{d.classList.add('cover');d.innerHTML='<span>💞</span><h2>Our Photo Album</h2><p>Tap to open</p>'}$('#book').append(d);d.onclick=()=>{if(i<4){d.classList.add('turned');burst(innerWidth/2,350,12)}};return d});
+$('#back').onclick=()=>{const t=leaves.filter(l=>l.classList.contains('turned')).pop();if(t)t.classList.remove('turned')};
+$('#polas').innerHTML=polas.map(([n,t])=>`<figure class="pola" style="margin:0"><img src="images/${n}.jpg" alt="Photo of Aniya"><p>${t}</p></figure>`).join('');
+$('#cake').onclick=()=>{burst(innerWidth/2,220,60);$('#cake').classList.add('out');$('#blow').textContent='Your wish is on its way ✨'};
+// gifts and cupid
+$$('.gift').forEach(b=>b.onclick=()=>{$('#boxes').style.display='none';const sc=$('#scroll');sc.classList.add('open');burst(innerWidth/2,200,50);
+ setTimeout(()=>sc.classList.add('unrolled'),100);setTimeout(()=>$('#last').style.display='inline-block',3200)});
+// bouquet that assembles itself
+const roses=[[150,62],[102,88],[198,88],[72,135],[228,135],[125,128],[175,128],[150,168]];
+let art=roses.map(([x,y],i)=>`<path class="grow" style="animation-delay:${i*.25}s" d="M150 300Q${(x+150)/2} 230 ${x} ${y}" stroke="#3f7d4a" stroke-width="5" fill="none"/>`).join('');
+art+=roses.map(([x,y],i)=>`<g transform="translate(${x} ${y})"><g class="grow" style="animation-delay:${2+i*.35}s"><circle r="30" fill="#9e0f32"/><circle r="21" fill="#c4173f"/><path d="M-14 2a14 14 0 1 1 14 13a9 9 0 1 1 6-11a5 5 0 1 1-7 2" fill="none" stroke="#ff8fa3" stroke-width="3"/></g></g>`).join('');
+art+=`<g class="grow" style="animation-delay:5s"><path d="M70 185L150 325L230 185Q150 235 70 185Z" fill="#f8e8c4" stroke="#f3cd7a" stroke-width="3"/><path d="M150 280l-35-18v36zM150 280l35-18v36z" fill="#a3163c"/><circle cx="150" cy="280" r="8" fill="#f3cd7a"/></g>`;
+$('#bouquet').innerHTML=art;
+// confetti, floating hearts
+function burst(x,y,n){for(let i=0;i<n;i++){const e=document.createElement('i');e.className='fx';e.textContent=['🌹','✨','❤️','🥀','💫'][i%5];e.style.cssText=`left:${x}px;top:${y}px;--x:${Math.random()*360-180}px;--y:${Math.random()*360-140}px;font-size:${14+Math.random()*18}px`;document.body.append(e);setTimeout(()=>e.remove(),1500)}}
+setInterval(()=>{const e=document.createElement('i');e.className='float';e.textContent='♥';e.style.cssText=`left:${Math.random()*95}vw;font-size:${14+Math.random()*26}px`;document.body.append(e);setTimeout(()=>e.remove(),9000)},600);
+addEventListener('pointerdown',e=>burst(e.clientX,e.clientY,5));
+// tape recorder: Happy Birthday as a gentle tune
+const N={g:392,a:440,b:494,c:523,d:587,e:659,f:698,h:784},SONG="g.75 g.25 a1 g1 c1 b2 g.75 g.25 a1 g1 d1 c2 g.75 g.25 h1 e1 c1 b1 a1 f.75 f.25 e1 c1 d1 c2";
+let ac,timer,playing=false;
+function loop(){let t=ac.currentTime+.1;for(const n of SONG.split(' ')){const d=+n.slice(1)*.65,o=ac.createOscillator(),g=ac.createGain();o.frequency.value=N[n[0]];g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.15,t+.05);g.gain.exponentialRampToValueAtTime(.001,t+d+.5);o.connect(g);g.connect(ac.destination);o.start(t);o.stop(t+d+.5);t+=d}timer=setTimeout(loop,(t-ac.currentTime+2)*1000)}
+function song(on){playing=on;clearTimeout(timer);if(ac)ac.close();ac=null;if(on){ac=new(window.AudioContext||window.webkitAudioContext)();loop()}$('#tape').classList.toggle('play',on);$('#tape small').textContent=on?'⏸ Happy Birthday':'▶ Play our song'}
+$('#tape').onclick=()=>song(!playing);
+// starts on her first touch, because browsers block sound before one
+addEventListener('click',e=>{if(!e.target.closest('#tape'))song(true)},{once:true,capture:true});
+addEventListener('pointerup',e=>{if(!playing&&!ac&&e.target.closest('#play'))song(true)},{once:true});
+</script></body></html>
